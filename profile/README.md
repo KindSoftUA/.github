@@ -1,9 +1,9 @@
 # KindSoftUA
 ### Reliable White-Label Web Development Partner for Digital Agencies & Creative Studios
 [![Website](https://img.shields.io/badge/Website-kindsoftua.com-0052FF?style=flat&logo=googlechrome&logoColor=white)](https://kindsoftua.com/)
-[![PageSpeed](https://img.shields.io/badge/Google_PageSpeed-100%2F100-success?style=flat&logo=lighthouse&logoColor=white)](https://kindsoftua.com/)
-[![Clutch](https://img.shields.io/badge/Clutch-Top_20_WordPress_Agency-red?style=flat&logo=clutch&logoColor=white)](https://kindsoftua.com/)
-[![Upwork](https://img.shields.io/badge/Upwork-Top_Rated_Plus-6FDA44?style=flat&logo=upwork&logoColor=white)](https://kindsoftua.com/)
+[![PageSpeed](https://img.shields.io/badge/Google_PageSpeed-100%2F100-success?style=flat&logo=lighthouse&logoColor=white)](https://pagespeed.web.dev/analysis/https-kindsoftua-com/xcjuf95flrwiztyamrunam?form_factor=mobile)
+[![Clutch](https://img.shields.io/badge/Clutch-Top_20_WordPress_Agency-red?style=flat&logo=clutch&logoColor=white)](https://clutch.co/profile/kindsoftua)
+[![Upwork](https://img.shields.io/badge/Upwork-Top_Rated_Plus-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/763371251675303936/)
 ---
 KindSoftUA is an engineering team specializing in production-ready WordPress architecture, bespoke clean HTML front-end development, and extreme speed optimization. We seamlessly integrate into agency workflows under strict NDAs, delivering pixel-perfect fidelity and rock-solid code.
 ### 🚀 Core Engineering Capabilities
