@@ -22,5 +22,6 @@ KindSoftUA is an engineering team specializing in production-ready WordPress arc
   
 * **Clutch Profile:** [Clutch](https://clutch.co/profile/kindsoftua)
 * **TechBehemoths Profile:** [TechBehemoths](https://techbehemoths.com/company/kindsoftua)
+  
 * **WellFound Profile:** [WellFound](https://wellfound.com/company/kindsoftua)
 * **Location:** Poltava, Ukraine (Serving Agencies Worldwide across North America & Europe)
