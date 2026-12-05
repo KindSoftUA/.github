@@ -19,8 +19,9 @@ KindSoftUA is an engineering team specializing in production-ready WordPress arc
 ### 🌐 Connect With Us
 * **Official Website:** [kindsoftua.com](https://kindsoftua.com/)
 * **Direct Inquiries:** [hello@kindsoftua.com](mailto:hello@kindsoftua.com)
+* **Location:** Poltava, Ukraine (Serving Agencies Worldwide across North America & Europe)
 ---   
 * **Clutch Profile:** [Clutch](https://clutch.co/profile/kindsoftua)
 * **TechBehemoths Profile:** [TechBehemoths](https://techbehemoths.com/company/kindsoftua)
 * **WellFound Profile:** [WellFound](https://wellfound.com/company/kindsoftua)
-* **Location:** Poltava, Ukraine (Serving Agencies Worldwide across North America & Europe)
+
