@@ -23,5 +23,6 @@ KindSoftUA is an engineering team specializing in production-ready WordPress arc
 ---   
 * **Clutch Profile:** [Clutch](https://clutch.co/profile/kindsoftua)
 * **TechBehemoths Profile:** [TechBehemoths](https://techbehemoths.com/company/kindsoftua)
+* **UpWork Profile:** [UpWork](https://www.upwork.com/agencies/763371251675303936/)
 * **WellFound Profile:** [WellFound](https://wellfound.com/company/kindsoftua)
 
