@@ -26,4 +26,6 @@ KindSoftUA is an engineering team specializing in production-ready WordPress arc
 * **UpWork Profile:** [UpWork](https://www.upwork.com/agencies/763371251675303936/)
 * **DesignRush Profile:** [DesignRush](https://www.designrush.com/agency/profile/kindsoftua) 
 * **WellFound Profile:** [WellFound](https://wellfound.com/company/kindsoftua)
+* **SortList Profile:** [SortList](https://www.sortlist.com/agency/kindsoftua)
+
 
