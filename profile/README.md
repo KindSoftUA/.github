@@ -27,5 +27,8 @@ KindSoftUA is an engineering team specializing in production-ready WordPress arc
 * **DesignRush Profile:** [DesignRush](https://www.designrush.com/agency/profile/kindsoftua) 
 * **WellFound Profile:** [WellFound](https://wellfound.com/company/kindsoftua)
 * **SortList Profile:** [SortList](https://www.sortlist.com/agency/kindsoftua)
+* **AgencySpotter Profile:** [AgencySpotter](https://www.agencyspotter.com/kindsoftua)
+* **Djinni Profile:** [Djinni](https://djinni.co/jobs/company-kindsoftua/)
+* **WebGuruAwards:** [WebGuruAwards](https://www.webguruawards.com/sites/kindsoftua-white-label-wordpress-dev-agency)
 
 
