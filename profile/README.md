@@ -1,5 +1,5 @@
 # KindSoftUA
-### Reliable White-Label Web Development Partner for Digital Agencies & Creative Studios
+### Reliable White-Label WordPress Web Development Partner for Digital Agencies & Creative Studios
 [![Website](https://img.shields.io/badge/Website-kindsoftua.com-0052FF?style=flat&logo=googlechrome&logoColor=white)](https://kindsoftua.com/)
 [![PageSpeed](https://img.shields.io/badge/Google_PageSpeed-100%2F100-success?style=flat&logo=lighthouse&logoColor=white)](https://pagespeed.web.dev/analysis/https-kindsoftua-com/xcjuf95flrwiztyamrunam?form_factor=mobile)
 [![Clutch](https://img.shields.io/badge/Clutch-Top_20_WordPress_Agency-red?style=flat&logo=clutch&logoColor=white)](https://clutch.co/profile/kindsoftua)
