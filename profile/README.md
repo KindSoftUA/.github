@@ -30,7 +30,8 @@ KindSoftUA is an engineering team specializing in production-ready WordPress arc
 * **AgencySpotter Profile:** [AgencySpotter](https://www.agencyspotter.com/kindsoftua)
 * **Djinni Profile:** [Djinni](https://djinni.co/jobs/company-kindsoftua/)
 * **WebGuruAwards:** [WebGuruAwards](https://www.webguruawards.com/sites/kindsoftua-white-label-wordpress-dev-agency)
-* **ProductHunt:** [WP Staging vs Production](https://www.producthunt.com/products/wp-staging-vs-production) 
+* **ProductHunt:** [WP Staging vs Production](https://www.producthunt.com/products/wp-staging-vs-production)
+* **Gust:** [Gust](https://gust.com/companies/kindsoftua) 
 
 
 
